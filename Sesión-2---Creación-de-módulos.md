@@ -13,7 +13,7 @@ Manifiesto del módulo
 Definición del paquete python
 
 ### Modelos
-_name
-Campos: [https://www.odoo.com/documentation/8.0/reference/orm.html#fields](https://www.odoo.com/documentation/8.0/reference/orm.html#fields)
+* _name
+* Campos: [https://www.odoo.com/documentation/8.0/reference/orm.html#fields](https://www.odoo.com/documentation/8.0/reference/orm.html#fields)
 
 ### Vistas
