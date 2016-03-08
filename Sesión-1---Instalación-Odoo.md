@@ -50,6 +50,7 @@ cp odoo/debian/openerp-server.conf conf/
  * DAEMON
  * CONFIG
  * LOGFILE
+ * USER
 * Crear directorio para el log
 * Copiar a /etc/init.d y hacer update-rc.d
 
