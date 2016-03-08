@@ -17,3 +17,5 @@ Definición del paquete python
 * Campos: [https://www.odoo.com/documentation/8.0/reference/orm.html#fields](https://www.odoo.com/documentation/8.0/reference/orm.html#fields)
 
 ### Vistas
+
+[https://www.odoo.com/documentation/8.0/reference/views.html](https://www.odoo.com/documentation/8.0/reference/views.html)
