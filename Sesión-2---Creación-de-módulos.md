@@ -33,3 +33,5 @@ Definición del paquete python
 ### Vistas
 
 [https://www.odoo.com/documentation/8.0/reference/views.html](https://www.odoo.com/documentation/8.0/reference/views.html)
+
+Many2many widgets [http://ludwiktrammer.github.io/odoo/form-widgets-many2many-fields-options-odoo.html](http://ludwiktrammer.github.io/odoo/form-widgets-many2many-fields-options-odoo.html)
