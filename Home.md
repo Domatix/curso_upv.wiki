@@ -1,1 +1,3 @@
-Welcome to the curso_upv wiki!
+# Curso Odoo
+
+* [[Sesión 1 - Instalación Odoo]]
