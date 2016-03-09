@@ -1,0 +1,7 @@
+# Asistentes
+
+models.TransientModel
+
+[https://books.google.es/books?id=BXjhBwAAQBAJ&pg=PT162&lpg=PT162&dq=odoo+models.TransientModel&source=bl&ots=GnAfDPgNXy&sig=OZ_a276suiS20JIUS1vXzW3Q9Ss&hl=es&sa=X&ved=0ahUKEwinzJut_LPLAhUFWRQKHegpCSU4ChDoAQgbMAA#v=onepage&q=odoo%20models.TransientModel&f=false](https://books.google.es/books?id=BXjhBwAAQBAJ&pg=PT162&lpg=PT162&dq=odoo+models.TransientModel&source=bl&ots=GnAfDPgNXy&sig=OZ_a276suiS20JIUS1vXzW3Q9Ss&hl=es&sa=X&ved=0ahUKEwinzJut_LPLAhUFWRQKHegpCSU4ChDoAQgbMAA#v=onepage&q=odoo%20models.TransientModel&f=false)
+
+# Traducciones
