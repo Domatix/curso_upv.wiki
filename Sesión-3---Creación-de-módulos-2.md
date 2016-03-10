@@ -6,6 +6,6 @@ models.TransientModel
 
 # Traducciones
 
-*Configuración/Traducciones/exportar, en formato po
-*Guardar en carpeta i18n
-*Reiniciar con opción --i18n-overwrite
+* Configuración/Traducciones/exportar, en formato po
+* Guardar en carpeta i18n
+* Reiniciar con opción --i18n-overwrite
