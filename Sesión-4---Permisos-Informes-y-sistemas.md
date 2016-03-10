@@ -6,6 +6,6 @@ Configurar conexión de red a las VMS:
 - Se añade una interfaz de red en modo NAT
 - Se arranca la VM
 - En el fichero /etc/network/interfaces se añade al final:
-'''auto eth1
-iface eth1 inet dhcp'''
+```auto eth1
+iface eth1 inet dhcp```
 sudo ifup eth1
