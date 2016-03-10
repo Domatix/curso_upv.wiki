@@ -14,5 +14,5 @@ models.TransientModel
 
 * Modelo _inherit
 * Vista:
-** field name='inherit_id' ref='modulo.vista'
-** fielf name='...' position=[before/after/replace]
+ * field name='inherit_id' ref='modulo.vista'
+ * fielf name='...' position=[before/after/replace]
