@@ -12,4 +12,4 @@ auto eth1
 iface eth1 inet dhcp
 ```
 
-sudo ifup eth1
+- sudo ifup eth1
