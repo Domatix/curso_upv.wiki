@@ -9,3 +9,10 @@ models.TransientModel
 * Configuración/Traducciones/exportar, en formato po
 * Guardar en carpeta i18n
 * Reiniciar con opción --i18n-overwrite
+
+# Extender módulo
+
+* Modelo _inherit
+* Vista:
+** field name='inherit_id' ref='modulo.vista'
+** fielf name='...' position=[before/after/replace]
