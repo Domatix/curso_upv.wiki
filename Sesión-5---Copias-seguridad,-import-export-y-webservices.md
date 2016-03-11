@@ -10,7 +10,7 @@
 # Webservices
 
 * xml-rpc https://www.odoo.com/documentation/8.0/api_integration.html
-* erppeek
+* erppeek https://erppeek.readthedocs.org/en/latest/
   * listar todos los clientes 'res.partner'
   * buscar cliente que se llama 'Axelor'
   * modificar nombre al cliente 'Axelor' por otro
