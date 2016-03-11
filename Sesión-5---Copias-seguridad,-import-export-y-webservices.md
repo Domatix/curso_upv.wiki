@@ -9,5 +9,5 @@
 
 # Webservices
 
-* xml-rpc
+* xml-rpc https://www.odoo.com/documentation/8.0/api_integration.html
 * erppeek
